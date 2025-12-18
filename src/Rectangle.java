@@ -1,53 +1,54 @@
-public class Rectangle {
-    private double width;
-    private double height;
-    private int id;
-    private static int idGen = 1;
+ public class Rectangle {
+     private double width;
+     private double height;
+     private int id;
+     private static int idGen = 1;
 
-    // Default constructor
-    public Rectangle() {
-        this.width = 1.0;
-        this.height = 1.0;
-        this.id = idGen++;
-    }
+     // Default constructor
+     public Rectangle() {
+         this.width = 1.0;
+         this.height = 1.0;
+         this.id = idGen++;
+     }
 
-    // Constructor with parameters
-    public Rectangle(double width, double height) {
-        this(); // call default constructor
-        setWidth(width);
-        setHeight(height);
-    }
+     // Constructor with parameters
+     public Rectangle(double width, double height) {
+         this(); // call default constructor
+         setWidth(width);
+         setHeight(height);
+     }
 
-    public double getWidth() {
-        return width;
-    }
+     public double getWidth() {
+         return width;
+     }
 
-    public void setWidth(double width) {
-        if (width <= 0) throw new IllegalArgumentException("Width must be > 0");
-        this.width = width;
-    }
+     public void setWidth(double width) {
+         if (width <= 0) throw new IllegalArgumentException("Width must be > 0");
+         this.width = width;
+     }
 
-    public double getHeight() {
-        return height;
-    }
+     public double getHeight() {
+         return height;
+     }
 
-    public void setHeight(double height) {
-        if (height <= 0) throw new IllegalArgumentException("Height must be > 0");
-        this.height = height;
-    }
+     public void setHeight(double height) {
+         if (height <= 0) throw new IllegalArgumentException("Height must be > 0");
+         this.height = height;
+     }
 
-    public double area() {
-        return width * height;
-    }
+     public double area() {
+         return width * height;
+     }
 
-    public double perimeter() {
-        return 2 * (width + height);
-    }
+     public double perimeter() {
+         return 2 * (width + height);
+     }
 
-    @Override
-    public String toString() {
-        return "Rectangle{id=" + id +
-                ", width=" + width +
-                ", height=" + height + "}";
-    }
-}
+     @Override
+     public String toString() {
+         return "Rectangle{id=" + id +
+                 ", width=" + width +
+                 ", height=" + height + "}";
+     }
+ }
+
